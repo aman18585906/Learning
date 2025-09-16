@@ -1,0 +1,1526 @@
+.foodfleet {
+    font-family: var(--font-family-Arboria_Medium);
+
+    .purple {
+        background-color: #724EE7 !important;
+    }
+
+    .fs_24 {
+        font-size: 24px;
+    }   
+
+    .mb_160 {
+        margin-bottom: 160px;
+    }
+
+    .heading_text {
+
+        .heading_h2 {
+            font-size: 45px;
+            font-family: var(--font-family-Arboria_Medium);
+        }
+
+        .sub_description {
+            font-size: 24px;
+            color: #FFFFFF99;
+        }
+    }
+
+    .hero-section {
+        .bnr_heading {
+            font-size: 58px;
+            font-family: var(--font-family-Arboria_Bold);
+        }
+
+        .bnr_description {
+            font-size: 22px;
+            color: #00000099;
+            font-family: var(--font-family-Arboria_Medium);
+        }
+
+
+        .bnr_btn,
+        .transparent {
+            font-weight: bold;
+            color: var(--black);
+            border-radius: 50px;
+            padding: 6px 10px 6px 20px;
+            background-color: #FFB723;
+            letter-spacing: 2px;
+            border: 1px solid transparent;
+            transition: 0.5s all ease-in-out;
+
+            .icon {
+                background-color: var(--white);
+                border-radius: 100%;
+                width: 41px;
+                height: 41px;
+            }
+
+            &:hover {
+                border: 1px solid black;
+                background-color: transparent;
+            }
+        }
+
+        .transparent {
+            border: 1px solid black;
+            background-color: transparent !important;
+
+
+
+            &:hover {
+                background-color: #FFB723 !important;
+
+            }
+
+        }
+
+        // .transparent {
+        //     border-radius: 50px;
+        //         color: black;
+        //     transition: 0.5s all ease-in-out;
+
+        //     .icon {
+        //         background-color: var(--white);
+        //         border-radius: 100%;
+        //         width: 41px;
+        //         height: 41px;
+        //     }
+
+        //     &:hover {
+        //         background-color: #FFB723;
+        //     }
+        // }
+    }
+
+    // 2nd section css start here
+    .impact-section {
+        text-align: center;
+        padding: 80px 20px;
+        background: #fff;
+
+        // .impact-title {
+        //     font-size: 50px;
+        //     margin-bottom: 50px;
+        //     color: #000;
+        // }
+
+        .impact-card {
+            background: #F3F3F3;
+            border-radius: 12px;
+            padding: 40px 20px 20px;
+            position: relative;
+            text-align: center;
+            transition: transform 0.3s ease;
+            margin-bottom: 30px;
+
+            &:hover {
+                transform: translateY(-5px);
+            }
+
+            &.highlight {
+                background: #FFDB91;
+            }
+
+            .outer_box {
+                position: absolute;
+                top: -100px;
+                left: 50%;
+                width: 82px;
+                height: 103px;
+                transform: translateX(-50%);
+                background: #FFDB91;
+                padding: 8px;
+                border-top-left-radius: 5px;
+                border-top-right-radius: 5px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+
+            }
+
+            .arrow-box {
+                position: absolute;
+                top: -50px;
+                left: 50%;
+                width: 82px;
+                height: 103px;
+                transform: translateX(-50%);
+                background: #FFB723;
+                padding: 8px;
+                border-radius: 5px;
+                display: inline-flex;
+                align-items: center;
+                justify-content: center;
+
+                svg {
+                    color: #000;
+                    font-size: 35px;
+                }
+            }
+
+            .impact_value {
+                font-size: 50px;
+                margin-top: 20px;
+                margin-bottom: 10px;
+            }
+
+            .impact_text {
+                font-size: 18px;
+                color: #000000cc;
+                margin: 0 auto;
+            }
+        }
+
+        .sub_description {
+            font-size: 24px;
+        }
+    }
+
+    // 3rd section css start here
+    .features_section {
+        background-color: #144739;
+
+        .feature_card {
+            .h_160 {
+                height: 160px;
+            }
+
+            background: transparent;
+
+            h5 {
+                font-size: 24px;
+            }
+
+            p {
+                font-size: 18px;
+                color: #fff9;
+            }
+        }
+
+
+
+        .icon_wrapper {
+            position: relative;
+            width: 82px;
+            height: 82px;
+            border: 1px solid rgb(255, 255, 255);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto;
+            background-color: rgba(255, 255, 255, 0.371);
+            display: flex;
+            align-items: center;
+
+            &:before {
+                content: "";
+                position: absolute;
+                top: 0;
+                left: 0;
+                width: 100%;
+                height: 100%;
+                border-radius: 100%;
+                background-color: rgba(0, 0, 0, 0);
+                border: 1px solid black;
+            }
+
+            .icon {
+
+                font-size: 40px;
+                width: 44px;
+                height: 44px;
+            }
+        }
+
+        .btn-outline-light {
+            font-weight: 600;
+            border: 1px solid #fff;
+        }
+
+        .bnr_btn {
+            font-weight: bold;
+            border-radius: 50px;
+            padding: 6px 10px 6px 20px;
+            background-color: var(--white);
+            letter-spacing: 2px;
+            width: fit-content !important;
+
+
+            .icon {
+                background-color: #144739;
+                border-radius: 100%;
+                width: 41px;
+                height: 41px;
+                color: var(--white);
+            }
+        }
+    }
+
+    // 4th cta section start here
+    section.cta {
+        padding: 180px 0;
+
+        .heading_h3 {
+            font-size: 36px ̰;
+        }
+
+        .fs_24 {
+            color: #FFFFFF99;
+            font-family: var(--font-family-Arboria_Medium);
+        }
+
+        .dark_green {
+            background: linear-gradient(93deg, rgba(20, 71, 57, 1) 19%, rgba(1, 0, 3, 1) 100%);
+        }
+
+        .img_position {
+            top: -70px;
+            right: 50px;
+        }
+
+        .bnr_btn {
+            font-weight: bold;
+
+            border-radius: 50px;
+            padding: 6px 10px 6px 20px;
+            background-color: var(--white);
+            letter-spacing: 2px;
+
+            .icon {
+                background-color: #144739;
+                border-radius: 100%;
+                width: 41px;
+                height: 41px;
+                color: var(--white);
+            }
+        }
+    }
+
+    // 5th  section start here
+    .challenges {
+        position: relative;
+
+        .sub_description {
+            font-size: 24px;
+        }
+
+        .bg_shape {
+            content: "";
+            width: 80%;
+            height: 100%;
+            position: absolute;
+            top: 0;
+            right: 0;
+            background-color: #F2F2F2;
+            display: block;
+        }
+
+        .challenge_item {
+            .number {
+                font-size: 76px;
+            }
+
+            .title {
+                font-size: 24px;
+            }
+
+            .description {
+                font-size: 18px;
+                color: #00000099;
+            }
+        }
+    }
+
+    // 6th  section start here
+    section.features_tabs {
+        background-color: #121212;
+
+        .active_tab {
+            font-size: 22px;
+            width: 192px;
+            text-align: start;
+            border-bottom: 5px solid #D9D9D999 !important;
+        }
+
+        .active-tab {
+
+            border-bottom: 5px solid #FFD700 !important;
+        }
+
+        .feature-card {
+            .outer_icon {
+                overflow: hidden;
+                border-radius: 100%;
+                border: 1px solid white;
+                width: 54px;
+                height: 54px;
+                padding: 4px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                .icon {
+                    width: 46px;
+                    height: 46px;
+                    padding: 6px;
+                    border-radius: 100%;
+                    border: 1px solid white;
+                }
+            }
+
+            h6 {
+                font-size: 20px;
+                color: white;
+            }
+
+            p {
+                font-size: 16px !important;
+            }
+        }
+    }
+
+
+    // 7th  section start here
+    .testimonials-section {
+        background-color: #121212;
+        color: #fff;
+
+        .section-title {
+            font-size: 2rem;
+            font-weight: 700;
+        }
+
+        .testimonial-card {
+            background-color: #111;
+            border: 1px solid #6C6C6C;
+            border-radius: 15px;
+
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+
+            .padding {
+                padding: 1.2rem;
+            }
+
+            &:hover {
+                transform: translateY(-5px);
+                box-shadow: 0px 4px 15px rgba(0, 0, 0, 0.5);
+            }
+
+            .stars {
+                span {
+                    color: #ffffff;
+                    font-size: 1.1rem;
+                    margin-right: 2px;
+                }
+            }
+
+            .testimonial-text {
+                font-size: 16px;
+                line-height: 1.6;
+                color: #FFFFFF99;
+                position: relative;
+
+                img {
+                    top: -16px;
+                }
+
+            }
+
+            .user-info {
+                border-top: 1px solid #FFFFFF99;
+                padding: 1.2rem;
+
+                img {
+                    width: 56px;
+                    height: 56px;
+                    object-fit: cover;
+                }
+
+                h6 {
+                    font-size: 20px;
+                    color: #fff;
+                }
+
+                small {
+                    font-size: 16px;
+                    color: #FFFFFF99;
+                }
+            }
+        }
+
+        .contact_section {
+            .outer_form {
+                border-radius: 50px;
+            }
+
+            .mb_5 {
+                margin-bottom: 30px;
+            }
+
+            .heading_h5 {
+                font-size: 22px;
+            }
+
+            .title {
+                font-size: 20px;
+                color: #FFFFFF80;
+            }
+
+            .heading_h3 {
+                font-size: 45px;
+            }
+
+            .address {
+                font-size: 24px;
+            }
+
+            textarea,
+            .input {
+                color: white !important;
+                background-color: #343434;
+                border-color: #606060 !important;
+                padding: 12px 14px;
+                border-radius: 10px;
+            }
+
+            textarea::placeholder,
+            input::placeholder {
+                font-size: 16px;
+                color: white !important;
+            }
+
+            .btn {
+                padding: 12px 14px;
+                border-radius: 10px;
+                letter-spacing: 2px;
+                font-size: 16px;
+            }
+        }
+    }
+
+    // 8th  section start here
+    section.choose_foodfleet {
+        .sub_description {
+            color: #FFFFFF99;
+            font-size: 24px;
+        }
+
+        .challenge_item {
+            .border_b {
+                position: relative;
+
+                .fleet_hover {
+                    position: absolute;
+                    top: -50%;
+                    left: 0%;
+                    opacity: 0;
+                    z-index: 6;
+                    transition: 0.5s all ease-in-out;
+                }
+
+                border-bottom: 1px solid #FFFFFF33;
+                transition: 0.5s all ease-in-out;
+
+                &:hover {
+                    border-bottom: 1px solid #FFB723;
+
+                    .number,
+                    .title,
+                    .description {
+                        color: #FFB723;
+
+                    }
+
+                    .fleet_hover {
+                        opacity: 1;
+                        left: 30%;
+                    }
+                }
+
+            }
+
+            .number {
+                font-size: 76px;
+                color: white;
+                transition: 0.5s all ease-in-out;
+            }
+
+            .title {
+                font-size: 24px;
+                color: white;
+                transition: 0.5s all ease-in-out;
+            }
+
+            .description {
+                font-size: 22px;
+                color: #FFFFFF99;
+                transition: 0.5s all ease-in-out;
+            }
+
+        }
+    }
+
+    // 9th  section start here
+    section.software_sec {
+        height: 900px !important;
+
+        .heading_h5 {
+            font-size: 28px;
+            transition: 0.5s all ease-in-out;
+        }
+
+        .same {
+            content: "";
+            height: 50%;
+            width: 100%;
+            position: absolute;
+            left: 0;
+
+        }
+
+        .yellow {
+            top: 0;
+            background-color: #ffbb33;
+
+        }
+
+        .white {
+            bottom: 0 !important;
+            background-color: rgb(255, 255, 255);
+        }
+
+        .mb_50 {
+            top: 100px;
+            position: relative;
+        }
+
+        .shadow-sm {
+            box-shadow: 0 2px 8px rgb(0 0 0 / 0.1) !important;
+        }
+
+        .text-center {
+            text-align: center !important;
+        }
+
+        // Card styles
+        >.container>.row>div {
+            display: flex;
+            justify-content: center;
+        }
+
+        .feature-card,
+        .bg-darkgreen,
+        .bg-lightgray {
+            border-radius: 1rem;
+            padding: 3rem 2rem;
+            box-sizing: border-box;
+            transition: box-shadow 0.3s ease;
+            transition: 0.5s all ease-in-out;
+
+            .sub_description {
+                font-size: 22px;
+                color: #0000008e !important;
+                transition: 0.5s all ease-in-out;
+            }
+
+            &:hover {
+                box-shadow: 0 8px 18px rgb(0 0 0 / 0.15);
+            }
+
+            &:hover {
+                background-color: #0d4e3c;
+
+                .heading_h5 {
+                    color: white;
+                }
+
+                .sub_description {
+                    color: #FFFFFF99 !important;
+                }
+
+                .icon {
+                    background-color: #BDBDBD40 !important;
+
+                    img {
+                        filter: invert(1);
+                    }
+                }
+
+            }
+        }
+
+        .bg-darkgreen {
+            .heading_h5 {
+                color: white !important;
+            }
+            background-color: #0d4e3c;
+            border: 1px solid #0A2D24;
+
+            .sub_description {
+                color: #FFFFFF99 !important;
+            }
+
+            .icon {
+                img {
+                    filter: initial(0) !important;
+                    transition: 0.5s all ease-in-out;
+                }
+
+            }
+
+
+        }
+
+        .bg-lightgray {
+            background-color: #F4F4F4;
+            border: 1px solid #14473933;
+            &:hover{
+                .heading_h5 {
+                    color: white !important;
+                }
+                .icon {
+                    background-color: #ffffff33 !important;
+                  img{
+                    filter: invert(1);
+                  }
+                }
+            }
+
+
+        }
+
+        // Icon wrapper
+        .icon {
+            width: 126px;
+            height: 126px;
+            margin-bottom: 1rem;
+            background-color: #fff3 !important;
+            border-radius: 22px;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+
+            img {
+                max-width: 78px;
+                max-height: 78px;
+                display: block;
+            }
+        }
+
+
+
+        p {
+            font-size: 0.95rem;
+            font-weight: 500;
+            line-height: 1.4;
+            margin: 0;
+        }
+
+
+    }
+
+    // 10th  section start here
+    .section_faq {
+        .bg-darkgreen {
+            a.btn:hover {
+                background-color: white !important;
+                color: #000 !important;
+            }
+        }
+
+
+    }
+
+    // FormFoodFleepComp css start here
+    .food_fleet_comp {
+        form {
+            border: none;
+        }
+    }
+
+    .foodfleet_form_model {
+        border-radius: 30px;
+        padding: 26px 40px;
+        border: 1px solid #724EE7;
+        background-color: #212121;
+
+        .input {
+            border-radius: 50px !important;
+            padding: auto 30px !important;
+
+        }
+
+        .custome_input {
+            background-color: #343434 !important;
+            border-color: #606060 !important;
+            padding: 2px 14px;
+
+            input {
+                margin: 0 !important;
+
+            }
+        }
+
+        input::placeholder {
+            color: #FFFFFF99 !important;
+        }
+
+        .m_header {
+            .titel {
+                font-size: 30px;
+            }
+
+            .description {
+                font-size: 20px;
+                color: #FFFFFF99;
+            }
+        }
+
+        .btn-cls {
+            width: 34px;
+            height: 34px;
+            border: 2px solid #724EE7 !important;
+            color: #724EE7;
+            top: 14px;
+            right: 14px;
+            border-radius: 100%;
+            content: unset !important;
+        }
+
+        input {
+            color: white !important;
+            background-color: #343434;
+            border-color: #606060 !important;
+            padding: 12px 14px;
+            border-radius: 10px;
+            margin-bottom: 20px;
+        }
+
+        input::placeholder {
+            font-size: 16px !important;
+            //  color: rgb(255, 0, 0) !important;
+        }
+
+
+    }
+
+
+}
+
+@media(min-width:320px) and (max-width:767px) {
+    .foodfleet {
+        .mb_160 {
+            margin-bottom: 60px;
+        }
+
+        .heading_text {
+            // margin-bottom: 70px;
+
+            .heading_h2 {
+                font-size: 28px;
+            }
+
+            .sub_description {
+                font-size: 18px !important;
+            }
+        }
+
+        .hero-section {
+            .bnr_heading {
+                font-size: 30px;
+            }
+
+            .bnr_description {
+                font-size: 16px !important;
+            }
+
+            .bnr_btn {
+                font-size: 12px;
+
+                .icon {
+                    width: 30px;
+                    height: 30px;
+                }
+            }
+        }
+
+        // 2nd css start here
+        .impact-section {
+            text-align: center;
+            padding: 80px 20px;
+            background: #fff;
+
+            .impact-card {
+
+                .outer_box,
+                .arrow-box {
+                    top: -21px;
+                    left: 50%;
+                    width: 60px;
+                    height: 60px;
+
+                    svg {
+                        color: #000;
+                        font-size: 26px;
+                    }
+                }
+
+                .impact_text {
+                    font-size: 18px !important;
+                }
+            }
+        }
+
+        // 3rd section css start here
+        .features_section {
+            background-color: #144739;
+
+            .feature_card {
+                .h_160 {
+                    height: unset;
+                }
+
+                .sub_description {
+                    font-size: 18px !important;
+                }
+            }
+
+        }
+
+
+        // 4th cta section start here
+        section.cta {
+            padding: 60px 0;
+
+            .img_position {
+                position: unset !important;
+            }
+        }
+
+        // 5th  section start here
+        .challenges {
+            position: relative;
+
+            .bg_shape {
+                width: 100%;
+
+            }
+
+            .challenge_item {
+                .number {
+                    font-size: 46px;
+                }
+
+                .title {
+                    font-size: 20px;
+                }
+
+                .description {
+                    font-size: 16px;
+                    color: #00000099;
+                }
+            }
+        }
+
+        // 6th  section start here
+        section.features_tabs {
+
+
+            .active_tab {
+                font-size: 18px;
+                width: unset;
+                text-align: start;
+                border-bottom: 5px solid #D9D9D999 !important;
+            }
+
+            .active-tab {
+
+                border-bottom: 5px solid #FFD700 !important;
+            }
+
+            .feature-card {
+                .outer_icon {
+                    overflow: hidden;
+                    border-radius: 100%;
+                    border: 1px solid white;
+                    width: 54px;
+                    height: 54px;
+                    padding: 4px;
+                    display: flex;
+                    align-items: center;
+                    justify-content: center;
+
+                    .icon {
+                        width: 46px;
+                        height: 46px;
+                        padding: 6px;
+                        border-radius: 100%;
+                        border: 1px solid white;
+                    }
+                }
+
+                h6 {
+                    font-size: 20px;
+                    color: white;
+                }
+
+                p {
+                    font-size: 16px !important;
+                }
+            }
+        }
+
+        // 7th  section start here
+        .testimonials-section {
+            .contact_section {
+
+                .outer_form {
+                    padding: 32px 20px !important;
+                    border-radius: 18px;
+
+                    .heading_h5 {
+                        font-size: 18px !important;
+                    }
+                }
+
+                .title {
+                    font-size: 18px !important;
+                    color: #FFFFFF80;
+                }
+
+                .heading_h3 {
+                    font-size: 28px;
+                }
+
+                .address {
+                    font-size: 18px !important;
+                }
+
+            }
+        }
+
+        // 8th  section start here
+        section.choose_foodfleet {
+            .sub_description {
+                font-size: 18px !important;
+            }
+
+            .challenge_item {
+                .fleet_hover {
+                    top: 0% !important;
+                }
+
+                .number {
+                    font-size: 46px;
+
+                }
+
+                .title {
+                    font-size: 20px;
+                }
+
+                .description {
+                    font-size: 16px;
+                }
+
+            }
+        }
+
+        // 9th  section start here
+        section.software_sec {
+            height: unset !important;
+
+            .mb_50 {
+                top: unset;
+                position: relative;
+            }
+        }
+
+        // 10th  section start here
+        .section_faq {
+            .heading_h3 {
+                font-size: 28px;
+            }
+
+            .sub_description {
+                font-size: 18px !important;
+            }
+
+            .bg-darkgreen {
+                .title {
+                    font-size: 24px;
+                }
+
+                .description {
+                    font-size: 16px !important;
+                }
+
+                .btn {
+                    font-size: 12px;
+                    border-radius: 8px;
+                }
+            }
+
+            .accordion-button {
+                span {
+                    font-size: 18px;
+                    padding-right: 40px;
+                }
+            }
+
+            .accordion-body {
+                font-size: 18px !important;
+            }
+        }
+
+
+
+
+    }
+}
+
+@media(min-width:768px) and (max-width:991px) {
+    .foodfleet {
+        .mb_160 {
+            margin-bottom: 60px;
+        }
+
+        .heading_text {
+            // margin-bottom: 70px;
+
+            .heading_h2 {
+                font-size: 32px;
+            }
+        }
+
+        .hero-section {
+            .bnr_heading {
+                font-size: 40px;
+            }
+
+            .bnr_description {
+                font-size: 16px !important;
+            }
+
+            .bnr_btn {
+                font-size: 12px;
+
+                .icon {
+                    width: 30px;
+                    height: 30px;
+                }
+            }
+        }
+
+        // 2nd css start here
+        .impact-section {
+            text-align: center;
+            padding: 80px 20px;
+            background: #fff;
+
+            .impact-card {
+
+                .outer_box,
+                .arrow-box {
+                    top: -21px;
+                    left: 50%;
+                    width: 60px;
+                    height: 60px;
+
+                    svg {
+                        color: #000;
+                        font-size: 26px;
+                    }
+                }
+
+                .impact_text {
+                    font-size: 18px !important;
+                }
+            }
+        }
+
+        // 4th cta section start here
+        section.cta {
+            padding: 60px 0;
+
+            .img_position {
+                position: unset !important;
+            }
+        }
+
+        // 5th  section start here
+        .challenges {
+            position: relative;
+
+            .bg_shape {
+                width: 100%;
+
+            }
+
+            .challenge_item {
+                .number {
+                    font-size: 46px;
+                }
+
+                .title {
+                    font-size: 20px;
+                }
+
+                .description {
+                    font-size: 16px;
+                    color: #00000099;
+                }
+            }
+        }
+
+        // 7th  section start here
+        .testimonials-section {
+            .contact_section {
+
+                .title {
+                    font-size: 18px !important;
+                    color: #FFFFFF80;
+                }
+
+                .heading_h3 {
+                    font-size: 32px !important;
+                }
+
+                .address {
+                    font-size: 18px !important;
+                }
+
+            }
+        }
+
+        // 8th  section start here
+        section.choose_foodfleet {
+            .sub_description {
+                font-size: 18px !important;
+            }
+
+            .challenge_item {
+
+
+                .number {
+                    font-size: 46px;
+
+                }
+
+                .title {
+                    font-size: 20px;
+                }
+
+                .description {
+                    font-size: 16px;
+                }
+
+            }
+        }
+
+        // 9th  section start here
+        section.software_sec {
+            height: unset !important;
+
+            .mb_50 {
+                top: unset;
+                position: relative;
+            }
+        }
+    }
+}
+
+@media(min-width:992px) and (max-width:1199px) {
+    .foodfleet {
+        .mb_160 {
+            margin-bottom: 140px;
+        }
+
+        .heading_text {
+            // margin-bottom: 120px;
+
+        }
+
+        .hero-section {
+            .bnr_heading {
+                font-size: 54px;
+            }
+
+            .bnr_description {
+                font-size: 21px !important;
+            }
+
+            .bnr_btn {
+                font-size: 12px;
+
+                .icon {
+                    width: 30px;
+                    height: 30px;
+                }
+            }
+
+
+        }
+
+        // 2nd css start here
+        .impact-section {
+            text-align: center;
+            padding: 80px 20px;
+            background: #fff;
+
+            .impact-card {
+
+                .outer_box {
+                    top: -60px !important;
+                }
+
+                .outer_box,
+                .arrow-box {
+                    top: -21px;
+                    left: 50%;
+                    width: 60px;
+                    height: 60px;
+
+                    svg {
+                        color: #000;
+                        font-size: 26px;
+                    }
+                }
+
+                .impact_value {
+                    font-size: 40px;
+                }
+
+                .impact_text {
+                    font-size: 18px !important;
+                }
+            }
+        }
+
+        // 4th cta section start here
+        section.cta {
+            padding: 60px 0;
+
+            .img_position {
+                position: unset !important;
+            }
+        }
+
+        // 5th  section start here
+        .challenges {
+            position: relative;
+
+            .bg_shape {
+                width: 100%;
+            }
+
+            .heading_h2 {
+                font-size: 40px;
+            }
+
+            .challenge_item {
+                .number {
+                    font-size: 40px;
+                }
+
+                .title {
+                    font-size: 20px;
+                }
+
+                .description {
+                    font-size: 16px;
+                }
+            }
+        }
+
+        // 7th  section start here
+        .testimonials-section {
+            .contact_section {
+
+                .title {
+                    font-size: 18px !important;
+                    color: #FFFFFF80;
+                }
+
+                .heading_h3 {
+                    font-size: 32px !important;
+                }
+
+                .address {
+                    font-size: 18px !important;
+                }
+
+            }
+        }
+
+        // 9th  section start here
+        section.software_sec {
+            height: 700px !important;
+
+            .heading_h5 {
+                font-size: 20px;
+            }
+
+            .feature-card,
+            .bg-darkgreen,
+            .bg-lightgray {
+                padding: 2rem 1rem;
+
+
+                .sub_description {
+                    font-size: 18px;
+                }
+            }
+
+            .icon {
+                width: 80px;
+                height: 80px;
+                border-radius: 16px;
+
+                img {
+                    max-width: 50px;
+                    max-height: 50px;
+                }
+            }
+
+
+
+
+
+        }
+
+        // 10th  section start here
+        .section_faq {
+            .heading_h3 {
+                font-size: 28px;
+            }
+
+            .bg-darkgreen {
+                .btn {
+                    padding: 10px 20px;
+                    font-size: 12px;
+                }
+            }
+
+            .accordion-button {
+                span {
+                    font-size: 18px;
+                    padding-right: 60px;
+
+                }
+            }
+        }
+    }
+}
+
+@media(min-width:1200px) and (max-width:1399px) {
+
+    // 4th cta section start here
+    section.cta {
+        padding: 140px 0 !important;
+
+        .img_position {
+            width: 420px !important;
+        }
+    }
+
+
+    // 5th  section start here
+    .challenges {
+        position: relative;
+
+        .bg_shape {
+            width: 100%;
+        }
+
+
+        .challenge_item {
+            .number {
+                font-size: 40px !important;
+            }
+
+            .title {
+                font-size: 20px !important;
+            }
+
+            .description {
+                font-size: 16px !important;
+
+            }
+        }
+    }
+
+    // 7th  section start here
+    .testimonials-section {
+        .contact_section {
+
+            .title {
+                font-size: 18px !important;
+                color: #FFFFFF80;
+            }
+
+            .heading_h3 {
+                font-size: 32px !important;
+            }
+
+            .address {
+                font-size: 18px !important;
+            }
+
+        }
+    }
+
+    // 9th  section start here
+    section.software_sec {
+        height: 700px !important;
+
+        .heading_h5 {
+            font-size: 24px !important;
+        }
+
+        .feature-card,
+        .bg-darkgreen,
+        .bg-lightgray {
+            padding: 2rem 1rem;
+
+
+            .sub_description {
+                font-size: 18px;
+            }
+        }
+
+        .icon {
+            width: 80px;
+            height: 80px;
+            border-radius: 16px;
+
+            img {
+                max-width: 50px;
+                max-height: 50px;
+            }
+        }
+    }
+}
+
+@media(min-width:1400px) and (max-width:1599px) {
+
+    // 5th  section start here
+    .challenges {
+        .app_img {
+            width: 600px;
+        }
+    }
+}
+
+@media(min-width:1600px) and (max-width:1799px) {
+
+    // 5th  section start here
+    // .challenges{
+    //     .app_img{
+    //         width: 700px;
+    //     }
+    // }
+}

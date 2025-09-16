@@ -1,0 +1,487 @@
+:root {
+  --font-family-inter: "Inter", sans-serif;
+  --font-family-noto: "Noto Serif KR", serif;
+  --font-family-dm-sans: DM Sans, sans-serif;
+  --font-family-Caveat: "Caveat", cursive;
+  --font-family-rowdies_bold: "Rowdies";
+  --font-family-proxima_nova: "Proxima Nova";
+  --font-family-proxima_ex_bold: "proximanovacond";
+  --font-family-proxima_semibold: "Proxima Nova Semibold";
+  --font-family-lato_black: "Lato-Black";
+  --font-family-Proxima-semi: " Proxima_Nova_Semibold";
+  --font-family-GeneralSans-regular: "GeneralSans-Regular";
+  --font-family-GeneralSans-Medium: "GeneralSans-Medium";
+  --font-family-Arboria_Black: "Arboria_Black";
+  --font-family-Arboria_Bold: "Arboria_Bold";
+ --font-family-Arboria_Medium: "Arboria_Medium";
+ --font-family-Arboria_Light: "Arboria_Light";
+ --font-family-Arboria_regular: "Arboria_regular";
+ 
+ /*  NEW: Arboria & Arbotek font variables */
+ /* --font-family-arboria-black: "Arboria-Black";
+ --font-family-arboria-bold: "Arboria-Bold";
+ --font-family-arboria-light: "Arboria-Light";
+ --font-family-arboria-medium: "Arboria-Medium";
+ --font-family-arbotek-thin: "Arbotek-Thin";
+ --font-family-arbotek-ultra: "Arbotek-Ultra"; */
+}
+/* Add_New_fonts_8_Sep_25 Arboria fonts start */
+@font-face {
+  font-family: Arboria_Black;
+  src: url("./fonts/Arboria_Black.otf");
+  }
+   
+  @font-face {
+  font-family: Arboria_Medium;
+  src: url("./fonts/Arboria_Medium.otf");
+  }
+   
+  @font-face {
+  font-family: Arboria_Bold;
+  src: url("./fonts/Arboria_Bold.otf");
+  }
+   
+  @font-face {
+  font-family: Arboria_Light;
+  src: url("./fonts/Arboria_Light.otf");
+  }
+   
+  @font-face {
+  font-family: Arboria_regular;
+  src: url("./fonts/Arboria_regular.otf");
+  }
+   
+  /* @font-face {
+  font-family: BebasNeue_Regular;
+  src: url("./fonts/BebasNeue-Regular.ttf");
+  } */
+  
+  
+  
+  /* Add_New_fonts_8_Sep_25 end*/
+/*  NEW: Arboria Fonts */
+/* @font-face {
+ font-family: "Arboria-Black";
+ src: url("./fonts/Arboria_Black.otf");
+}
+
+@font-face {
+ font-family: "Arboria-Bold";
+ src: url("./fonts/Arboria_Bold.otf");
+}
+
+@font-face {
+ font-family: "Arboria-Light";
+ src: url("./fonts/Arboria_Light.otf");
+}
+
+@font-face {
+ font-family: "Arboria-Medium";
+ src: url("./fonts/Arboria_Medium.otf");
+} */
+
+
+@font-face {
+  font-family: Rowdiesbold;
+  src: url('./fonts/Rowdies-Bold.ttf');
+}
+
+
+@font-face {
+  font-family: NovaLight;
+  src: url('./fonts/Proxima-Nova-Light.otf');
+}
+
+
+@font-face {
+  font-family: proximanovacond;
+  src: url('./fonts/proximanovacond-extrabold.otf');
+}
+
+@font-face {
+  font-family: LatoBold;
+  src: url('./fonts/Lato-Bold.ttf');
+}
+
+
+@font-face {
+  font-family: Proxima Nova Semibold;
+  src: url("./fonts/Mark-Simonson-Proxima-Nova-Semibold.otf");
+}
+
+
+@font-face {
+  font-family: Proxima Nova;
+  src: url("./fonts/Mark-Simonson-Proxima-Nova-Light.otf");
+}
+
+
+@font-face {
+  font-family: Poppins-Medium;
+  src: url("./fonts/Poppins-Medium.ttf");
+}
+
+
+@font-face {
+  font-family: Poppins-Regular;
+  src: url("./fonts/Poppins-Regular.ttf");
+}
+
+
+@font-face {
+  font-family: brigends;
+  src: url("./fonts/brigends.otf");
+}
+
+
+@font-face {
+  font-family: Proxima_Nova_Semibold;
+  src: url("./fonts/Proxima_Nova_Semibold.ttf");
+}
+
+
+@font-face {
+  font-family: GeneralSans-Regular;
+  src: url("./fonts/GeneralSans-Regular.otf");
+}
+
+
+
+@font-face {
+  font-family: GeneralSans-Medium;
+  src: url("./fonts/GeneralSans-Medium.otf");
+}
+
+
+@font-face {
+  font-family: Proxima_Nova_Regular;
+  src: url("./fonts/Proxima_Nova_Regular.ttf");
+}
+
+
+@font-face {
+  font-family: Antonio-Bold;
+  src: url("./fonts/Antonio-Bold.ttf");
+}
+
+
+@font-face {
+  font-family: Antonio-Bold;
+  src: url("./fonts/Antonio-Bold.ttf");
+}
+
+
+@font-face {
+  font-family: Onest-Medium;
+  src: url("./fonts/Onest-Medium.ttf");
+}
+
+
+@font-face {
+  font-family: Onest-Regular;
+  src: url("./fonts/Onest-Regular.ttf");
+}
+
+
+@font-face {
+  font-family: Onest-SemiBold;
+  src: url("./fonts/Onest-SemiBold.ttf");
+}
+
+
+@font-face {
+  font-family: Onest-Light;
+  src: url("./fonts/Onest-Light.ttf");
+}
+@font-face {
+  font-family:Onest-Thin;
+  src: url("./fonts/Onest-Thin.ttf");
+}
+
+
+
+.bold {
+  font-family: Onest-SemiBold;
+}
+.thin {
+  font-family:Onest-Thin !important;
+}
+
+
+.semib_bold{
+  font-family: Onest-SemiBold !important;
+}
+
+
+
+
+html,
+body {
+  overflow-x: hidden;
+  font-family: var(--font-family-proxima_nova) !important;
+}
+
+
+
+.font-antonio {
+  font-family: Antonio-Bold !important;
+  text-transform: uppercase;
+  font-size: 428px;
+  /* transform: scale(.7, 1); */
+  white-space: nowrap;
+  mix-blend-mode: hard-light;
+  text-align: start;
+}
+
+
+.moving {
+  animation: marquee 2s linear infinite;
+}
+
+
+@keyframes marquee {
+  from {
+    transform: translateX(0);
+  }
+
+
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+
+
+
+::-webkit-scrollbar {
+  width: 12px;
+}
+
+::-webkit-scrollbar-track {
+  -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.3); 
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb {
+  border-radius: 10px;
+  -webkit-box-shadow: inset 0 0 6px rgba(0,0,0,0.5); 
+}
+
+
+/* 
+.brochure-container {
+  text-align: center;
+  margin: 3rem auto;
+  max-width: 570px !important;
+  padding: 4rem 0;
+}
+
+.brochure-title {
+  font-size: 2rem;
+  display: flex;
+  align-items: baseline;
+  gap: 15px;
+  letter-spacing: 3px;
+}
+
+.brochure-title .line {
+  flex: 1;
+  height: 6px;
+  background-color: #017bec;
+  display: inline-block;
+}
+
+.brochure-title1 {
+  font-size: 5.5rem;
+  letter-spacing: 3px;
+}
+
+
+
+.brochure-btn {
+  letter-spacing: 1px;
+  padding: 0.75rem 1.5rem !important;
+  border-radius: 8px;
+  border: 1px solid transparent;
+}
+
+@media (max-width: 992px) {
+  .brochure-container {
+    max-width: 90%;
+    padding: 3rem 0;
+  }
+
+  .brochure-title {
+    font-size: 2.8rem;
+  }
+
+  .brochure-title1 {
+    font-size: 4.5rem;
+  }
+
+} */
+
+@media (max-width: 768px) {
+  .brochure-title {
+    font-size: 2.2rem;
+    gap: 10px;
+  }
+
+  .brochure-title1 {
+    font-size: 3.5rem;
+  }
+
+
+}
+
+@media (max-width: 576px) {
+  .brochure-container {
+    padding: 2rem 1rem;
+  }
+
+  .brochure-title {
+    font-size: 1.8rem;
+  }
+
+  .brochure-title1 {
+    font-size: 2.5rem;
+  }
+
+
+  .brochure-btn {
+    width: 100%;
+    font-size: 16px;
+  }
+}
+
+
+
+/* add new css tart */
+.section_faq {
+  .sub_description {
+  color: #00000099;
+  }
+  .border_radius{
+  border-radius: 30px;
+  }
+  .title {
+  font-size: 30px;
+  }
+   
+  .description {
+  font-size: 18px;
+  color: #FFFFFF99;
+  }
+   
+  .btn {
+  padding: 12px 30px;
+  color: white;
+  border-radius: 50px;
+  letter-spacing: 2px;
+  text-transform: Uppercase;
+  background-color: #FFFFFF21;
+  border: 1px solid #FFFFFF;
+  }
+   
+  .profile {
+  width: 76px;
+  height: 76px;
+  }
+  
+  
+  
+  .bg-darkgreen {
+  background-color: #044d3b !important;
+  }
+   
+  .custom-accordion-item {
+  background-color: #eeeeee !important;
+  border-radius: 0.5rem !important;
+  overflow: hidden !important;
+  }
+   
+  .custom-accordion-item .accordion-button {
+  background-color: #eeeeee !important;
+  border-radius: 0.5rem !important;
+  }
+   
+  /* Active state */
+  .custom-accordion-item .accordion-button:not(.collapsed) {
+  background-color: #eeeeee !important;
+  box-shadow: none !important;
+  color: black !important;
+  }
+   
+  .custom-accordion-item .accordion-body {
+  border-radius: 0 0 0.5rem 0.5rem !important;
+  }
+   
+  /* Remove focus/active border/line */
+  .custom-accordion-item .accordion-button:focus,
+  .custom-accordion-item .accordion-button:active {
+  box-shadow: none !important;
+  border: none !important;
+  outline: none !important;
+  }
+   
+  /* Arrow background white */
+  .custom-accordion-item .accordion-button::after {
+  background-color: white !important;
+  border-radius: 50% !important;
+  display: flex;
+  justify-content: center !important;
+ 
+  align-items: center !important;
+  padding: 10px !important;
+  }
+   
+  .custom-accordion-item .accordion-button::after {
+  position: relative;
+  /* keep original positioning */
+  z-index: 1;
+  /* ensure arrow stays on top */
+  }
+   
+  .custom-accordion-item .accordion-button::before {
+  content: "";
+  position: absolute !important;
+  width: 28px !important;
+  height: 28px !important;
+  border-radius: 50% !important;
+  background-color: white;
+  right: 1rem !important;
+  top: 50% !important;
+  transform: translateY(-50%) !important;
+  z-index: 0 !important;
+   
+  }
+   
+  .accordion-body {
+  background: #eeeeee !important;
+  font-size: 20px !important;
+   
+  }
+   
+  button.accordion-button {
+  padding: 20px;
+   
+  span {
+  font-size: 20px;
+  color: black !important;
+  padding-right: 134px;
+  }
+  }
+   
+  .accordion:before {
+  content: unset !important;
+  height: 96%;
+  width: 2px;
+  background: #464343;
+  position: absolute;
+  left: -27px;
+  }
+   
+  .heading_h3 {
+  font-size: 45px;
+  }
+  }

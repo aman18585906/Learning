@@ -1,0 +1,149 @@
+.cta_clr {
+  background-color: var(--white);
+  border-radius: 10px;
+  box-shadow: 0 7px 29px 0 hsla(240, 5%, 41%, 0.2);
+  overflow: hidden;
+
+  h2 {
+    // font-size: 54px;
+    font-size: 46px;
+    font-family: LatoBold;
+  }
+
+  .inner_txt .btn {
+    padding: 4px;
+    border: 2px solid var(--white);
+    position: relative;
+
+    &:before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 0%;
+      height: 100%;
+      background-color: var(--white);
+      transition: 0.5s all;
+    }
+
+    &:hover {
+      &:before {
+        width: 100%;
+      }
+    }
+
+    span {
+      background: var(--white);
+      padding: 10px 20px;
+      border-radius: 6px;
+      margin-right: 10px;
+      color: var(--black);
+      transition: all 0.5s;
+    }
+  }
+
+  a.btn_bg {
+    transition: 0.5s all;
+    svg {
+      color: var(--white);
+    }
+    &:hover {
+      color: var(--black) !important  ;
+      svg {
+        fill: black !important;
+        color: black !important;
+      }
+    }
+  }
+  .Image_box {
+    top:  -74px !important;
+  }
+}
+
+@media (min-width: 320px) and (max-width: 575px) {
+  .cta_clr {
+    h2 {
+      font-size: 22px;
+    }
+    .inner_txt .btn {
+      padding: 3px;
+      span {
+        padding: 4px 12px;
+        border-radius: 4px;
+        margin-right: 4px;
+        font-size: 15px;
+      }
+    }
+  }
+}
+@media (min-width: 576px) and (max-width: 767px) {
+  .cta_clr {
+    h2 {
+      font-size: 26px;
+    }
+    .inner_txt .btn {
+      padding: 3px;
+      span {
+        padding: 4px 12px;
+        border-radius: 4px;
+        margin-right: 4px;
+        font-size: 15px;
+      }
+    }
+  }
+}
+@media (min-width: 768px) and (max-width: 991px) {
+  .cta {
+    .container {
+      position: relative;
+      .cta_clr {
+        h2 {
+          font-size: 22px;
+        }
+        .inner_txt .btn {
+          padding: 3px;
+          span {
+            padding: 4px 12px;
+            border-radius: 4px;
+            margin-right: 4px;
+            font-size: 15px;
+          }
+        }
+        .Image_box {
+          top: -80px !important;
+        }
+      }
+    }
+  }
+}
+@media (min-width: 992px) and (max-width: 1199px) {
+  .cta {
+    .container {
+      position: relative;
+      .cta_clr {
+        h2 {
+          font-size: 28px;
+        }
+
+        .Image_box {
+          top: -133px !important;
+        }
+      }
+    }
+  }
+}
+@media (min-width: 1200px) and (max-width: 1399px) {
+  .cta {
+    .container {
+      position: relative;
+      .cta_clr {
+        h2 {
+          font-size: 36px;
+        }
+        .Image_box {
+          top: -98px !important;
+        }
+      }
+    }
+  }
+}

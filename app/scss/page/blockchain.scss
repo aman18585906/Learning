@@ -1,0 +1,47 @@
+.blockchain_page {
+    background-color: black;
+
+    .blockchain_sec {
+        .blockchain_data {
+            h1 {
+                font-family: "Arboria-Black" !important;
+                font-weight: 900;
+                font-size: 53px;
+
+            }
+
+            p {
+                font-family: "Arboria-Medium";
+                font-weight: 500;
+                font-size: 18px;
+
+            }
+
+            .text_grey {
+                color: #747474;
+            }
+
+            .banner_btn {
+                .btns {
+                    font-family: "Arboria-Medium";
+                    border: 1px solid #724EE7;
+                    border-radius: 12px;
+                    padding: 10px 30px;
+                    color: white;
+                    font-weight: 500;
+                    font-size: 17px;
+                }
+
+                .how_btn {
+                    background-color: #724EE7;
+                }
+
+                .learn_btn {
+
+                    background-color: black;
+
+                }
+            }
+        }
+    }
+}
